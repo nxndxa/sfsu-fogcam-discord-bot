@@ -25,8 +25,3 @@ Then run:
 npm start
 ```
 
-## Notes
-
-- `.env` is intentionally ignored so secrets do not get committed.
-- The bot stores the last image hash in `data/lastHash.txt`.
-- The default startup behavior initializes the current image hash without posting.
